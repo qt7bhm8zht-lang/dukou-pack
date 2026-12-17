@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
-  "url": "https://aka.doubaocdn.com/s/jVDoUEdBuK",
-  "note": "修复 curl HTTP2 framing 报错导致下载失败；Wine 下载支持镜像自切；环境自检修正 ditto 误判"
+  "version": "1.6.1",
+  "url": "https://aka.doubaocdn.com/s/VfFUW7ccJ3",
+  "note": "修复误报“已是最新”：多镜像结果全部回收后取最高版本"
 }

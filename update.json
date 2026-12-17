@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "url": "https://aka.doubaocdn.com/s/oiMbiEBUjA",
-  "note": "内置在线更新；修复下载 Wine 失败（上游改了安装包命名）"
+  "version": "1.6.0",
+  "url": "https://aka.doubaocdn.com/s/jVDoUEdBuK",
+  "note": "修复 curl HTTP2 framing 报错导致下载失败；Wine 下载支持镜像自切；环境自检修正 ditto 误判"
 }

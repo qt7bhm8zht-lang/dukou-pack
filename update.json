@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
-  "url": "https://aka.doubaocdn.com/s/IvOyPgIGAv",
-  "note": "修复 Wine 下载卡在 0%：15 秒无速度自动中断并换镜像；进度改为百分比+已下载MB"
+  "version": "1.7.1",
+  "url": "https://aka.doubaocdn.com/s/ABHTPHcoUz",
+  "note": "Wine 下载卡 0% 修复：卡住 8 秒自动换镜像，进度显示百分比与已下载 MB"
 }

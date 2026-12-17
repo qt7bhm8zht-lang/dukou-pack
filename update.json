@@ -1,0 +1,5 @@
+{
+  "version": "1.5.0",
+  "url": "https://aka.doubaocdn.com/s/oiMbiEBUjA",
+  "note": "内置在线更新；修复下载 Wine 失败（上游改了安装包命名）"
+}

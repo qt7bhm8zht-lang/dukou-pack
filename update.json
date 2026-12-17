@@ -1,5 +1,5 @@
 {
-  "version": "1.6.1",
-  "url": "https://aka.doubaocdn.com/s/VfFUW7ccJ3",
-  "note": "修复误报“已是最新”：多镜像结果全部回收后取最高版本"
+  "version": "1.7.0",
+  "url": "https://aka.doubaocdn.com/s/IvOyPgIGAv",
+  "note": "修复 Wine 下载卡在 0%：15 秒无速度自动中断并换镜像；进度改为百分比+已下载MB"
 }

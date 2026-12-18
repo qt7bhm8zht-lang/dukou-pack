@@ -1,5 +1,5 @@
 {
-  "version": "1.7.1",
-  "url": "https://aka.doubaocdn.com/s/ABHTPHcoUz",
-  "note": "Wine 下载卡 0% 修复：卡住 8 秒自动换镜像，进度显示百分比与已下载 MB"
+  "version": "1.8.0",
+  "url": "https://aka.doubaocdn.com/s/C99C61BKhT",
+  "note": "转换产物自动补 macOS 编辑菜单（修复复制粘贴），启动报错改为写日志不弹窗"
 }

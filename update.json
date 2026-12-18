@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
-  "url": "https://aka.doubaocdn.com/s/9ZIaDPqnxA",
-  "note": "转换完成后自动清隔离属性，并弹出带复制按钮的终端命令提示"
+  "version": "1.9.1",
+  "url": "https://aka.doubaocdn.com/s/ZdFSkl9erk",
+  "note": "提示命令改为按实际软件名与输出路径自适应生成"
 }

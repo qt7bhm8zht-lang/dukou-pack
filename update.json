@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
-  "url": "https://aka.doubaocdn.com/s/C99C61BKhT",
-  "note": "转换产物自动补 macOS 编辑菜单（修复复制粘贴），启动报错改为写日志不弹窗"
+  "version": "1.9.0",
+  "url": "https://aka.doubaocdn.com/s/9ZIaDPqnxA",
+  "note": "转换完成后自动清隔离属性，并弹出带复制按钮的终端命令提示"
 }

@@ -1,5 +1,5 @@
 {
-  "version": "1.9.1",
-  "url": "https://aka.doubaocdn.com/s/ZdFSkl9erk",
-  "note": "提示命令改为按实际软件名与输出路径自适应生成"
+  "version": "2.0.0",
+  "url": "https://aka.doubaocdn.com/s/VZ08fXRJVs",
+  "note": "Wine 改用国内加速源，下载不上时可粘地址或用本机已下好的包"
 }

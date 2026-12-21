@@ -1,5 +1,5 @@
 {
-  "version": "3.4.3",
-  "url": "https://aka.doubaocdn.com/s/h0oSVzYdcr",
-  "note": "启动崩溃后弹出「关掉 Vulkan 再试一次」一键处理：自动禁用 winevulkan 并把图形后端切回 Wine 自带后重启程序；瓶子页也有 Vulkan 开/关按钮"
+  "version": "3.4.4",
+  "url": "https://aka.doubaocdn.com/s/V47DFSmLxN",
+  "note": "新增「扫描本机其它 Wine（应用宝等）」：自动找 /Applications 和用户目录里其它封装自带的 wine64，一键切换成它那份运行时"
 }

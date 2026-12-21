@@ -1,5 +1,5 @@
 {
-  "version": "3.2.1",
-  "url": "https://aka.doubaocdn.com/s/fD1ZvkTydW",
-  "note": "补上中文字体：瓶子自动装 Arial Unicode MS 并替换宋体/微软雅黑等字体名，中文安装界面不再变方框；启动带 zh_CN locale；应用列表过滤 *_rs / *_service 这类后台组件"
+  "version": "3.2.2",
+  "url": "https://aka.doubaocdn.com/s/vLnj92bMoV",
+  "note": "安装前自动结束瓶子里正在运行的程序（解决「无法关闭，请手动关闭后单击重试」）；瓶子页新增「结束瓶内程序」按钮"
 }

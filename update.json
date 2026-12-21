@@ -1,5 +1,5 @@
 {
-  "version": "3.3.0",
-  "url": "https://aka.doubaocdn.com/s/hQeGNfqhHw",
-  "note": "瓶子外的程序若瓶子里已有同一份，自动改从 C: 盘那份启动（应用列表、桌面启动器、旧快捷方式都走这个判断）；安装前默认先整份复制进 drive_c/Games"
+  "version": "3.3.1",
+  "url": "https://aka.doubaocdn.com/s/Qqg93BA1nZ",
+  "note": "照着 CrossOver 26.3 的运行时补齐：自动从 CrossOver 借 .NET(wine-mono) 与 IE(wine-gecko) 组件，设置里也有一键借用按钮；瓶子里的程序不再因为缺 mono/gecko 直接崩"
 }

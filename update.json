@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
-  "url": "https://aka.doubaocdn.com/s/rBfFFRd7Fs",
-  "note": "瓶子可存到移动硬盘：位置可改、旧瓶子一键搬家；环境自检显示 Wine 版本与剩余空间"
+  "version": "3.0.0",
+  "url": "https://aka.doubaocdn.com/s/lebYJGU7UI",
+  "note": "打游戏补上图型后端：DXMT v0.81（DX10/11→Metal，帧数翻倍）＋ D3DMetal（DX12，自动借用本机 GPTK/CrossOver）；瓶子可切换后端、一键显示 Metal 帧率"
 }

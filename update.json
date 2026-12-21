@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
-  "url": "https://aka.doubaocdn.com/s/lebYJGU7UI",
-  "note": "打游戏补上图型后端：DXMT v0.81（DX10/11→Metal，帧数翻倍）＋ D3DMetal（DX12，自动借用本机 GPTK/CrossOver）；瓶子可切换后端、一键显示 Metal 帧率"
+  "version": "3.0.1",
+  "url": "https://aka.doubaocdn.com/s/FaPeiVbn1Q",
+  "note": "图型后端 DXMT v0.81 + D3DMetal；修在线更新检测不到新版（镜像都收齐再比版本，新增 gh-proxy/ghproxy.net/gitmirror 源）"
 }

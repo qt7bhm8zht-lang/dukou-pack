@@ -1,5 +1,5 @@
 {
-  "version": "3.2.2",
-  "url": "https://aka.doubaocdn.com/s/vLnj92bMoV",
-  "note": "安装前自动结束瓶子里正在运行的程序（解决「无法关闭，请手动关闭后单击重试」）；瓶子页新增「结束瓶内程序」按钮"
+  "version": "3.2.3",
+  "url": "https://aka.doubaocdn.com/s/1sbIVluuAA",
+  "note": "应用卡片右上角新增 ✕ 卸载：一次删掉该程序在瓶子里的安装目录、AppData 配置、快捷方式和桌面启动器，并显示会删哪些路径、能释放多少空间"
 }

@@ -1,5 +1,5 @@
 {
-  "version": "3.3.1",
-  "url": "https://aka.doubaocdn.com/s/Qqg93BA1nZ",
-  "note": "照着 CrossOver 26.3 的运行时补齐：自动从 CrossOver 借 .NET(wine-mono) 与 IE(wine-gecko) 组件，设置里也有一键借用按钮；瓶子里的程序不再因为缺 mono/gecko 直接崩"
+  "version": "3.3.2",
+  "url": "https://aka.doubaocdn.com/s/s3M9KhfBju",
+  "note": "安装流程闭环：安装器开始前拍瓶子快照，等安装器全部退出后自动 diff 出新装上的程序，在卡片上直接给出可点的启动按钮，并写进应用列表"
 }

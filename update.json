@@ -1,5 +1,5 @@
 {
-  "version": "3.4.2",
-  "url": "https://aka.doubaocdn.com/s/smPFubvkEK",
-  "note": "分卷自解压包（xxx.part1.exe）改为先在 Mac 上解开再处理，不再让 32 位 SFX 在 Wine 里跑（那正是这类包里最容易崩的一环）；识别到 32 位程序时日志会提示 WoW64 相关问题"
+  "version": "3.4.3",
+  "url": "https://aka.doubaocdn.com/s/h0oSVzYdcr",
+  "note": "启动崩溃后弹出「关掉 Vulkan 再试一次」一键处理：自动禁用 winevulkan 并把图形后端切回 Wine 自带后重启程序；瓶子页也有 Vulkan 开/关按钮"
 }

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.1",
-  "url": "https://aka.doubaocdn.com/s/FaPeiVbn1Q",
-  "note": "图型后端 DXMT v0.81 + D3DMetal；修在线更新检测不到新版（镜像都收齐再比版本，新增 gh-proxy/ghproxy.net/gitmirror 源）"
+  "version": "3.0.2",
+  "url": "https://aka.doubaocdn.com/s/OEoK3QbSd9",
+  "note": "图形后端 DXMT v0.81 + D3DMetal；更新检查改多镜像比版本，新增「粘地址立即更新」；瓶子可切后端、显示 Metal 帧率"
 }

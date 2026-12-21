@@ -1,5 +1,5 @@
 {
-  "version": "3.2.6",
-  "url": "https://aka.doubaocdn.com/s/TPGHPqVi1r",
-  "note": "应用 ⋯ 菜单新增「在桌面创建启动器（Mac 双击可用）」：生成真正的 .app，双击就走渡口配好的瓶子、图形后端和 locale，不依赖 Windows 的 .lnk"
+  "version": "3.2.7",
+  "url": "https://aka.doubaocdn.com/s/qLjU23GpqK",
+  "note": "装在 Mac 文件夹（Z: 盘）里的程序，启动前会问要不要复制进瓶子改走 C: 盘，避免读不到资源直接崩；启动时把工作目录设成程序所在目录"
 }

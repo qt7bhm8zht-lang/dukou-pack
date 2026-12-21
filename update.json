@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
-  "url": "https://aka.doubaocdn.com/s/LMGqEdjbs7",
-  "note": "新增瓶子：独立 Windows 环境（XP/Win7/Win10…）、整瓶导出导入、一键生成启动器"
+  "version": "2.2.0",
+  "url": "https://aka.doubaocdn.com/s/rBfFFRd7Fs",
+  "note": "瓶子可存到移动硬盘：位置可改、旧瓶子一键搬家；环境自检显示 Wine 版本与剩余空间"
 }

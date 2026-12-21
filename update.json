@@ -1,5 +1,5 @@
 {
-  "version": "3.1.2",
-  "url": "https://aka.doubaocdn.com/s/AiF2VV0qpG",
-  "note": "修根因：界面加了文件后内容变多，把下面的输入条挤成一条缝。现在除日志外都不许压缩，整页可滚动；窗口默认放大到 1000×780；候选程序按钮也放大了"
+  "version": "3.1.3",
+  "url": "https://aka.doubaocdn.com/s/ubUuXN4rPR",
+  "note": "修「用 CrossOver 启动」：渡口优先用自己下的 Wine；借 CrossOver/Whisky 时自动带上它的 CX_ROOT，并提示你装渡口自带的；图形后端在借用模式下自动退回 Wine 自带"
 }

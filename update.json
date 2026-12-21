@@ -1,5 +1,5 @@
 {
-  "version": "3.4.0",
-  "url": "https://aka.doubaocdn.com/s/fnWEfvIBKa",
-  "note": "设置里新增「一键对齐 CrossOver」：自动借用它整套运行时（Wine + wine-mono + wine-gecko + D3DMetal），并把所有瓶子切到 D3DMetal 图形后端，行为和 CrossOver 一致"
+  "version": "3.4.1",
+  "url": "https://aka.doubaocdn.com/s/SXe5pBXLYj",
+  "note": "给瓶子补上路径桥：Z: 盘映射、C:\\Games 固定存在、桌面里挂「Mac 桌面/Mac 下载/Mac 文稿」快捷方式，安装器的浏览对话框能翻到 Mac 文件夹；复制进瓶子后卡片上直接显示可复制的安装路径"
 }

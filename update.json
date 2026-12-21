@@ -1,5 +1,5 @@
 {
-  "version": "3.3.2",
-  "url": "https://aka.doubaocdn.com/s/s3M9KhfBju",
-  "note": "安装流程闭环：安装器开始前拍瓶子快照，等安装器全部退出后自动 diff 出新装上的程序，在卡片上直接给出可点的启动按钮，并写进应用列表"
+  "version": "3.3.3",
+  "url": "https://aka.doubaocdn.com/s/UgWGo9noFM",
+  "note": "学会认安装包：xxx.part1.exe 这类分卷自解压、Setup/Install/Extract 命名的 exe 一律按「安装程序」处理，自动把同目录其他分卷一起放进瓶子再解包；不再误判成免安装绿色版"
 }

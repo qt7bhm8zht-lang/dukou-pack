@@ -1,5 +1,5 @@
 {
-  "version": "3.2.0",
-  "url": "https://aka.doubaocdn.com/s/DvdB5UzpY0",
-  "note": "界面按 CrossOver 思路重做：左边「应用 / 瓶子 / 设置」，中间就是应用图标列表，装软件只留一个蓝色按钮；图形后端、Wine 下载、瓶子位置、更新、诊断全部收进设置；日志收进可收起的抽屉"
+  "version": "3.2.1",
+  "url": "https://aka.doubaocdn.com/s/fD1ZvkTydW",
+  "note": "补上中文字体：瓶子自动装 Arial Unicode MS 并替换宋体/微软雅黑等字体名，中文安装界面不再变方框；启动带 zh_CN locale；应用列表过滤 *_rs / *_service 这类后台组件"
 }

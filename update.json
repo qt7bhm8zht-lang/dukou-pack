@@ -1,5 +1,5 @@
 {
-  "version": "3.2.7",
-  "url": "https://aka.doubaocdn.com/s/qLjU23GpqK",
-  "note": "装在 Mac 文件夹（Z: 盘）里的程序，启动前会问要不要复制进瓶子改走 C: 盘，避免读不到资源直接崩；启动时把工作目录设成程序所在目录"
+  "version": "3.2.8",
+  "url": "https://aka.doubaocdn.com/s/OJmQUDtbP5",
+  "note": "安装卡新增「先把文件放进瓶子再安装」（默认勾选）：安装前自动把整个文件夹/解包内容复制进 drive_c/Games，安装程序与游戏全程在瓶子里，不再从 Mac 桌面（Z: 盘）跑"
 }

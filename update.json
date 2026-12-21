@@ -1,5 +1,5 @@
 {
-  "version": "3.3.3",
-  "url": "https://aka.doubaocdn.com/s/UgWGo9noFM",
-  "note": "学会认安装包：xxx.part1.exe 这类分卷自解压、Setup/Install/Extract 命名的 exe 一律按「安装程序」处理，自动把同目录其他分卷一起放进瓶子再解包；不再误判成免安装绿色版"
+  "version": "3.4.0",
+  "url": "https://aka.doubaocdn.com/s/fnWEfvIBKa",
+  "note": "设置里新增「一键对齐 CrossOver」：自动借用它整套运行时（Wine + wine-mono + wine-gecko + D3DMetal），并把所有瓶子切到 D3DMetal 图形后端，行为和 CrossOver 一致"
 }

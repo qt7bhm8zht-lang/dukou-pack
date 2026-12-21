@@ -1,5 +1,5 @@
 {
-  "version": "3.2.9",
-  "url": "https://aka.doubaocdn.com/s/UDLmkNrlWK",
-  "note": "不再默认禁用 .NET / IE 控件（mscoree、mshtml 禁掉会让不少启动器直接崩，CrossOver 也不关）；设置里可选「优先用 CrossOver 的 Wine」"
+  "version": "3.3.0",
+  "url": "https://aka.doubaocdn.com/s/hQeGNfqhHw",
+  "note": "瓶子外的程序若瓶子里已有同一份，自动改从 C: 盘那份启动（应用列表、桌面启动器、旧快捷方式都走这个判断）；安装前默认先整份复制进 drive_c/Games"
 }

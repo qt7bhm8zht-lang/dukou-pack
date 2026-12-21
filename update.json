@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0",
-  "url": "https://aka.doubaocdn.com/s/p1lVVWIeDl",
-  "note": "直接拖文件夹/压缩包（zip/7z/rar/iso）：自动解包、自动找出 setup.exe / *.msi 并启动安装；绿色版自动认主程序；瓶子里可列出已装程序直接启动"
+  "version": "3.1.1",
+  "url": "https://aka.doubaocdn.com/s/8KRwnx0LHN",
+  "note": "把「手动更新」和「换个源下 Wine」两个输入条放大了一号（14px 输入框、主色按钮、加标题），整体小字也调大了；3.1.0 的文件夹/压缩包自动识别安装程序同步包含"
 }

@@ -1,5 +1,5 @@
 {
-  "version": "3.2.5",
-  "url": "https://aka.doubaocdn.com/s/nCptrIOFPT",
-  "note": "应用 ⋯ 菜单新增「用兼容模式启动（关图形加速）」，给 Chromium / 网页壳类程序绕开 GPU 初始化崩溃；程序崩溃时日志会直接给出这句提示"
+  "version": "3.2.6",
+  "url": "https://aka.doubaocdn.com/s/TPGHPqVi1r",
+  "note": "应用 ⋯ 菜单新增「在桌面创建启动器（Mac 双击可用）」：生成真正的 .app，双击就走渡口配好的瓶子、图形后端和 locale，不依赖 Windows 的 .lnk"
 }

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.2",
-  "url": "https://aka.doubaocdn.com/s/OEoK3QbSd9",
-  "note": "图形后端 DXMT v0.81 + D3DMetal；更新检查改多镜像比版本，新增「粘地址立即更新」；瓶子可切后端、显示 Metal 帧率"
+  "version": "3.1.0",
+  "url": "https://aka.doubaocdn.com/s/p1lVVWIeDl",
+  "note": "直接拖文件夹/压缩包（zip/7z/rar/iso）：自动解包、自动找出 setup.exe / *.msi 并启动安装；绿色版自动认主程序；瓶子里可列出已装程序直接启动"
 }

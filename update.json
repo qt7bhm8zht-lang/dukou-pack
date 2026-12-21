@@ -1,5 +1,5 @@
 {
-  "version": "3.2.3",
-  "url": "https://aka.doubaocdn.com/s/1sbIVluuAA",
-  "note": "应用卡片右上角新增 ✕ 卸载：一次删掉该程序在瓶子里的安装目录、AppData 配置、快捷方式和桌面启动器，并显示会删哪些路径、能释放多少空间"
+  "version": "3.2.4",
+  "url": "https://aka.doubaocdn.com/s/9obSnxwRm1",
+  "note": "应用卡片右上角改为 ⋯ 菜单：① 卸载这个程序（删掉它在瓶子里的文件）② 删除整个瓶子 ③ 在访达中显示"
 }

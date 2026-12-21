@@ -1,5 +1,5 @@
 {
-  "version": "3.2.4",
-  "url": "https://aka.doubaocdn.com/s/9obSnxwRm1",
-  "note": "应用卡片右上角改为 ⋯ 菜单：① 卸载这个程序（删掉它在瓶子里的文件）② 删除整个瓶子 ③ 在访达中显示"
+  "version": "3.2.5",
+  "url": "https://aka.doubaocdn.com/s/nCptrIOFPT",
+  "note": "应用 ⋯ 菜单新增「用兼容模式启动（关图形加速）」，给 Chromium / 网页壳类程序绕开 GPU 初始化崩溃；程序崩溃时日志会直接给出这句提示"
 }
